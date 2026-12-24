@@ -83,8 +83,16 @@ OPNsense and Wazuh APIs (`/traffic`, `/alerts`, `/anomalies`, `/bandwidth`).
 ![Custom OPNsense Firewall dashboard homepage](dashboard/screenshots/dashboard-homepage.jpg)
 
 > *Active connections, threats blocked, anomalies detected, bandwidth usage, traffic
-> overview, and bandwidth-by-app breakdown. A Wazuh SIEM integration tab (alert feed,
-> threat distribution, alert trends) is shown in Fig 7 of the report.*
+> overview, and bandwidth-by-app breakdown.*
+
+**Wazuh SIEM integration tab** (from the capstone build — Fig 7 in
+[`docs/report.pdf`](docs/report.pdf)):
+
+![Wazuh SIEM integration tab — alert feed, threat distribution, alert trends](dashboard/screenshots/dashboard-wazuh-tab.jpg)
+
+> *Alert feed with severity ratings (brute force / SQLi / port scan, each with a
+> Block Source action), threat distribution, and alert-trends chart — the SIEM view
+> this lab's simulations and custom rules are built to feed.*
 
 New lab screenshots (attack + alert pairs, before/after tuning) are pending:
 [`dashboard/screenshots/`](dashboard/screenshots/).

@@ -5,9 +5,7 @@
 | File | Source | What it shows |
 |------|--------|---------------|
 | [`dashboard-homepage.jpg`](dashboard-homepage.jpg) | Capstone report, Fig 6 | Dashboard homepage — active connections, threats blocked, anomalies, bandwidth usage, traffic overview, bandwidth-by-app pie |
-
-The report's Fig 7 (Wazuh SIEM integration tab — alert feed, threat distribution,
-alert trends) is visible in [`../../docs/report.pdf`](../../docs/report.pdf).
+| [`dashboard-wazuh-tab.jpg`](dashboard-wazuh-tab.jpg) | Capstone report, Fig 7 | Wazuh SIEM integration tab — alert feed with severities (brute force / SQLi / port scan), threat distribution, alert trends |
 
 ## Pending (after lab rebuild)
 
