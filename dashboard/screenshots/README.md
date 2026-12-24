@@ -1,13 +1,16 @@
 # Dashboard screenshots
 
-**Status:** ⬜ pending lab rebuild.
+## Included
 
-Planned captures (from the playbook):
+| File | Source | What it shows |
+|------|--------|---------------|
+| [`dashboard-homepage.jpg`](dashboard-homepage.jpg) | Capstone report, Fig 6 | Dashboard homepage — active connections, threats blocked, anomalies, bandwidth usage, traffic overview, bandwidth-by-app pie |
+
+The report's Fig 7 (Wazuh SIEM integration tab — alert feed, threat distribution,
+alert trends) is visible in [`../../docs/report.pdf`](../../docs/report.pdf).
+
+## Pending (after lab rebuild)
 
 - [ ] Attack console (left) + Wazuh alert (right), same timestamp — one per simulation
 - [ ] Before/after rule-tuning alert counts
-- [ ] React telemetry dashboard rendering live alerts
-
-Dashboard figures from the original capstone build are in
-[`../../docs/report.pdf`](../../docs/report.pdf) (Fig 6 – Custom Dashboard Homepage,
-Fig 7 – Charts Showcase).
+- [ ] React telemetry dashboard rendering **live** alerts from the rebuilt lab

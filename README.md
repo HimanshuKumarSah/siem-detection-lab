@@ -78,8 +78,16 @@ Writeups live in [`simulations/`](simulations/).
 React + Node.js + Chart.js telemetry UI served behind Nginx, pulling live data from the
 OPNsense and Wazuh APIs (`/traffic`, `/alerts`, `/anomalies`, `/bandwidth`).
 
-Dashboard figures are included in [`docs/report.pdf`](docs/report.pdf) (Fig 6–7).
-Lab screenshots are pending: [`dashboard/screenshots/`](dashboard/screenshots/).
+**Dashboard homepage** (from the capstone build — Fig 6 in [`docs/report.pdf`](docs/report.pdf)):
+
+![Custom OPNsense Firewall dashboard homepage](dashboard/screenshots/dashboard-homepage.jpg)
+
+> *Active connections, threats blocked, anomalies detected, bandwidth usage, traffic
+> overview, and bandwidth-by-app breakdown. A Wazuh SIEM integration tab (alert feed,
+> threat distribution, alert trends) is shown in Fig 7 of the report.*
+
+New lab screenshots (attack + alert pairs, before/after tuning) are pending:
+[`dashboard/screenshots/`](dashboard/screenshots/).
 
 ## 6. Coverage gaps / limitations
 
